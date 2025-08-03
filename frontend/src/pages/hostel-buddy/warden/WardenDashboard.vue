@@ -16,7 +16,7 @@
             <router-link to="/admin-profile" @click="showDropdown = false">
               <i class="fas fa-user"></i> My Profile
             </router-link>
-            <a href="#" @click.prevent="logout">
+            <a href="/" @click.prevent="logout">
               <i class="fas fa-sign-out-alt"></i> Logout
             </a>
           </div>
@@ -37,7 +37,7 @@
           </button>
         </div>
         <div class="mobile-menu-items">
-          <div class="mobile-menu-item" @click="navigateTo('/announcements')">
+          <div class="mobile-menu-item" @click="navigateTo('/announcement-form')">
             <i class="fas fa-bullhorn"></i>
             <span>Announcements</span>
           </div>
@@ -87,7 +87,7 @@
          
           <div class="mobile-menu-item" @click="navigateTo('/rules')">
             <i class="fas fa-clipboard-list"></i>
-            <span>Edit Rules</span>
+            <span>Rules</span>
           </div>
         </div>
       </div>
@@ -271,26 +271,9 @@ export default {
           description: 'Manage student fee payments',
           route: '/fee-management',
           bgColor: '#e0f7fa'
-        },
-        // {
-        //   title: 'Student Details',
-        //   icon: 'fas fa-user-graduate',
-        //   description: 'View and manage student records',
-        //   route: '/student-management',
-        //   bgColor: '#f1f8e9'
-        // },
-       
-        // {
-        //   title: 'Fee Reports',
-        //   icon: 'fas fa-file-invoice',
-        //   description: 'Generate fee payment reports',
-        //   route: '/payment-tracking',
-        //   bgColor: '#e8eaf6'
-        // },
-       
-       
+        },    
         {
-          title: 'Edit Rules',
+          title: 'Rules',
           icon: 'fas fa-clipboard-list',
           description: 'Update hostel rules and policies',
           route: '/rules',
@@ -338,7 +321,7 @@ export default {
     logout() {
       console.log("Logging out...")
       this.showDropdown = false
-      this.$router.push('/login')
+      this.$router.push('/')
     },
     navigateTo(route) {
       this.$router.push(route)

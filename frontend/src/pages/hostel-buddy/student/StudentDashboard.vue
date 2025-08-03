@@ -16,7 +16,7 @@
             <router-link to="/student-profile" @click="showDropdown = false">
               My Profile
             </router-link>
-            <a href="#" @click.prevent="logout">Logout</a>
+            <a href="/" @click.prevent="logout">Logout</a>
           </div>
         </div>
         <button class="hamburger-btn" @click="toggleMobileMenu">
